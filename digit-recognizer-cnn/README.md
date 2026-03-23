@@ -4,12 +4,14 @@
 
 Kaggle `Digit Recognizer` 대회를 기반으로 진행한 이미지 분류 실습입니다. 손글씨 숫자 이미지를 입력받아 `0`부터 `9`까지의 클래스를 분류하는 문제를 다룹니다.
 
-## 핵심 내용
+## 사용한 기법
 
-- 픽셀 값 정규화
+- 픽셀 값을 `0~1` 범위로 정규화
+- 라벨 원-핫 인코딩(`to_categorical`)
 - TensorFlow/Keras 기반 CNN 모델 구성
-- `Conv2D`, `MaxPooling`, `Dropout`, `BatchNormalization` 활용
-- 검증 정확도 기준 모델 저장 및 학습 추이 확인
+- `Conv2D`, `MaxPooling2D`, `Dropout`, `BatchNormalization` 활용
+- `EarlyStopping`, `ModelCheckpoint`를 이용한 학습 관리
+- `Adam` 옵티마이저 기반 학습
 
 ## 파일
 
